@@ -11,6 +11,7 @@ import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import WelcomeScreen from "@/components/WelcomeScreen";
 import ScrollProgress from "@/components/ScrollProgress";
+import CursorAura from "@/components/CursorAura";
 
 export default function Home() {
   const [showWelcome, setShowWelcome] = useState(true);
@@ -28,6 +29,7 @@ export default function Home() {
       <AnimatePresence mode="wait">
         {showWelcome && <WelcomeScreen onStart={() => setShowWelcome(false)} />}
       </AnimatePresence>
+      {!showWelcome && <CursorAura />}
 
       <div className="relative z-0">
         <Navbar />
