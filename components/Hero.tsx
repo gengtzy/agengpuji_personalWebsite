@@ -180,8 +180,8 @@ export default function Hero() {
               </a>
 
               <a 
-                href="/Ageng%20Puji%20Pangestu%20CV.pdf" 
-                download="Ageng Puji Pangestu CV.pdf"
+                href="/CV_Ageng%20Puji%20Pangestu.pdf"
+                download="CV_Ageng Puji Pangestu.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-h-12 flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-white/15 bg-white/[0.025] px-4 py-3 text-sm font-medium text-gray-300 transition-colors hover:border-white/35 hover:bg-white/5 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#05e448] sm:flex-none sm:gap-3 sm:px-6"

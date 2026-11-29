@@ -232,7 +232,7 @@ export default function About() {
                   <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#05e448]" />
                   Open to full-stack opportunities
                 </p>
-                <a href="/Ageng%20Puji%20Pangestu%20CV.pdf" download="Ageng Puji Pangestu CV.pdf" className="mt-5 inline-flex items-center gap-3 text-sm text-white transition-colors hover:text-[#05e448] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#05e448]">
+                <a href="/CV_Ageng%20Puji%20Pangestu.pdf" download="CV_Ageng Puji Pangestu.pdf" className="mt-5 inline-flex items-center gap-3 text-sm text-white transition-colors hover:text-[#05e448] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#05e448]">
                   Download resume <ArrowUpRight />
                 </a>
               </div>
